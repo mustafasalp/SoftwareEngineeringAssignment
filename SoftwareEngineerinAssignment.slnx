@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SoftwareEngineerinAssignment.Test/SoftwareEngineerinAssignment.Tests.csproj" />
+  <Project Path="SoftwareEngineeringAssignment.Core/SoftwareEngineeringAssignment.Core.csproj" />
+</Solution>
